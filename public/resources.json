@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "title": "Introduction to Data Structures",
+    "department": "CSE",
+    "semester": "3rd",
+    "type": "Notes",
+    "subject": "Data Structures",
+    "description": "Comprehensive notes on arrays, linked lists, stacks, and queues"
+  },
+  {
+    "id": 2,
+    "title": "Web Development Fundamentals",
+    "department": "IT",
+    "semester": "4th",
+    "type": "Syllabus",
+    "subject": "Web Development",
+    "description": "Course syllabus covering HTML, CSS, JavaScript, and React"
+  },
+  {
+    "id": 3,
+    "title": "Database Management Systems",
+    "department": "CSE",
+    "semester": "4th",
+    "type": "Notes",
+    "subject": "DBMS",
+    "description": "Detailed notes on SQL, normalization, and database design"
+  },
+  {
+    "id": 4,
+    "title": "Academic Calendar 2024-25",
+    "department": "BCA",
+    "semester": "All",
+    "type": "Timetable",
+    "subject": "General",
+    "description": "Complete academic calendar and semester schedule"
+  },
+  {
+    "id": 5,
+    "title": "Operating Systems Concepts",
+    "department": "CSE",
+    "semester": "5th",
+    "type": "Notes",
+    "subject": "Operating Systems",
+    "description": "In-depth notes on processes, threading, memory management, and scheduling"
+  },
+  {
+    "id": 6,
+    "title": "Object-Oriented Programming",
+    "department": "IT",
+    "semester": "2nd",
+    "type": "Notes",
+    "subject": "OOP",
+    "description": "Complete guide to OOP concepts, design patterns, and best practices"
+  },
+  {
+    "id": 7,
+    "title": "Computer Networks Syllabus",
+    "department": "CSE",
+    "semester": "5th",
+    "type": "Syllabus",
+    "subject": "Networks",
+    "description": "Syllabus covering OSI model, TCP/IP, routing, and network security"
+  },
+  {
+    "id": 8,
+    "title": "Class Timetable - 3rd Semester",
+    "department": "BCA",
+    "semester": "3rd",
+    "type": "Timetable",
+    "subject": "General",
+    "description": "Weekly class schedule and examination timeline"
+  },
+  {
+    "id": 9,
+    "title": "Discrete Mathematics",
+    "department": "CSE",
+    "semester": "3rd",
+    "type": "Notes",
+    "subject": "Mathematics",
+    "description": "Notes on sets, relations, functions, and graph theory"
+  },
+  {
+    "id": 10,
+    "title": "Software Engineering Principles",
+    "department": "IT",
+    "semester": "5th",
+    "type": "Notes",
+    "subject": "Software Engineering",
+    "description": "SDLC, design patterns, testing strategies, and project management"
+  },
+  {
+    "id": 11,
+    "title": "Cloud Computing Basics",
+    "department": "IT",
+    "semester": "6th",
+    "type": "Notes",
+    "subject": "Cloud Computing",
+    "description": "Introduction to AWS, Azure, and cloud infrastructure"
+  },
+  {
+    "id": 12,
+    "title": "Artificial Intelligence Syllabus",
+    "department": "CSE",
+    "semester": "6th",
+    "type": "Syllabus",
+    "subject": "AI",
+    "description": "Course outline for machine learning, neural networks, and NLP"
+  }
+]
